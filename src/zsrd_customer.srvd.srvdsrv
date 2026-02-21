@@ -1,0 +1,4 @@
+@EndUserText.label: 'service definition for customer'
+define service ZSRD_CUSTOMER {
+  expose ZC_CUSTOMER_CDS;
+}

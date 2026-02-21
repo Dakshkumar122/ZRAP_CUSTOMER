@@ -1,0 +1,39 @@
+@Metadata.layer: #CORE
+annotate view ZC_CUSTOMER_CDS
+    with 
+{
+  @UI.facet: [{
+      id: 'Customerid',
+      purpose: #STANDARD,
+      position: 10,
+      label: 'Customerid',
+      type: #IDENTIFICATION_REFERENCE
+
+  }]
+  
+@UI.lineItem:[ { position: 10, label:'Customerid '} ]
+ @UI.identification: [{position: 10, label:'Customerid '}]
+    Customerid;
+    @UI.lineItem:[ { position: 20 , label:'Firstname' } ]
+     @UI.identification: [{position: 10 , label:'Firstname'}]
+    Firstname;
+    @UI.lineItem:[ { position: 30 , label:'Lastname' } ]
+     @UI.identification: [{position: 10 , label:'Lastname' }]
+    Lastname;
+    @UI.lineItem:[ { position: 40 , label:'Title' } ]
+     @UI.identification: [{position: 10 , label:'Title'}]
+    Title;
+    @UI.lineItem:[ { position: 50 , label:'Street' } ]
+     @UI.identification: [{position: 10 , label:'Street'}]
+    Street;
+    @UI.lineItem:[ { position: 60 , label:'Postalcode' } ]
+     @UI.identification: [{position: 10 , label:'Postalcode'}]
+    Postalcode;
+    @UI.lineItem:[ { position: 70 , label:'City' } ]
+     @UI.identification: [{position: 10 , label:'City'}]
+    City;
+    @UI.lineItem:[ { position: 80 , label:'Countrycode' } ]
+     @UI.identification: [{position: 10, label:'Countrycode'}]
+    Countrycode;
+    
+}

@@ -1,0 +1,14 @@
+unmanaged implementation in class zbp_i_customer_cds unique;
+strict ( 2 );
+
+define behavior for ZI_CUSTOMER_CDS alias Customer
+//late numbering
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+//  field ( readonly ) Customerid;
+}
